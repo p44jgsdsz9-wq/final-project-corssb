@@ -1,0 +1,1 @@
+My project uses machine learning to classify breast cancer tumors as either **benign** or **malignant** based on medical features such as cell size and shape. The model is trained on labeled data to learn patterns and make accurate predictions, and it performs well in distinguishing between the two cases.
